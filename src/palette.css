@@ -1,0 +1,32 @@
+/* A smaller, more collectible colour study; the destination stays in view. */
+.palette-grid {
+  width: min(46%, 286px);
+  gap: 9px;
+}
+
+.palette-tile {
+  border-radius: 10px;
+  padding: 15px 16px;
+  box-shadow: 0 3px 12px rgba(19, 18, 13, .18);
+}
+
+.palette-tile span,
+.palette-tile small { font-size: 8px; }
+.palette-tile strong { font-size: 11px; }
+
+.packing-item { position: relative; }
+.packing-item input {
+  display: block;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.packing-item input:focus-visible + .custom-check {
+  outline: 2px solid #2f382b;
+  outline-offset: 2px;
+}
+
+@media (max-width: 760px) {
+  .palette-grid { width: min(62%, 265px); }
+}
