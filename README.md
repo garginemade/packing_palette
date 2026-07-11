@@ -6,7 +6,7 @@ Palette Pack is a little summer project I built for myself — a travel packing 
 
 I made this mostly to play around with real APIs, weather logic, colour extraction, and just to have a genuinely useful tool for my own trips. It's very much a work in progress — there's a long list of things I still want to add, break, and rebuild.
 
-🔗 **Live:** [packing-palette-67zupgyz6-gargii.vercel.app](https://vercel.com/gargii/packing-palette/B2UG2jdjMPKzT935W8yb7MwTNp3H)
+🔗 **Live:** https://packing-palette.vercel.app/
 
 ---
 
